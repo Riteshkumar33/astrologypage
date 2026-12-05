@@ -114,9 +114,15 @@ const MainContentWithSidebar = () => {
               </a>
             </div>
 
-            <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 text-sm text-ref-body">
-              <strong className="text-ref-dark">📍 Address:</strong> #32/126, Mehaboob Bazaar, 9th Cross, Hosa Guru
-              Rajnagar Colony, Bengaluru 29
+            <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 text-sm text-ref-body space-y-2">
+              <p>
+                <strong className="text-ref-dark">📍 Address 1:</strong> #3, J Cross Rd, Tavarekere, Krishnappa Garden,
+                1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560029
+              </p>
+              <p>
+                <strong className="text-ref-dark">📍 Address 2:</strong> 21/29, 2nd Main Road, near Ayyappa Temple, BTM
+                Layout 1st Stage, Bangalore 560029
+              </p>
             </div>
           </div>
 

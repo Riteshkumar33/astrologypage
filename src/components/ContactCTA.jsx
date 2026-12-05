@@ -41,9 +41,14 @@ const ContactCTA = () => {
           </div>
 
           <p className="font-serif-display text-xl font-bold text-white">Syed Maula • Aamil Kamil</p>
-          <p className="text-ref-gold-soft text-sm mt-1">
-            📍 #32/126, Mehaboob Bazaar, 9th Cross, Hosa Guru Rajnagar Colony, Bengaluru 29
-          </p>
+          <div className="text-ref-gold-soft text-sm mt-3 space-y-2 max-w-xl mx-auto">
+            <p>
+              📍 #3, J Cross Rd, Tavarekere, Krishnappa Garden, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560029
+            </p>
+            <p>
+              📍 21/29, 2nd Main Road, near Ayyappa Temple, BTM Layout 1st Stage, Bangalore 560029
+            </p>
+          </div>
         </div>
       </div>
     </section>

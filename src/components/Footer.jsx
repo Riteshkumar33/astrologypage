@@ -83,7 +83,11 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-2 text-white/75 leading-relaxed">
                 <span className="shrink-0">📍</span>
-                <span>#32/126, Mehaboob Bazaar, 9th Cross, Hosa Guru Rajnagar Colony, Bengaluru 29</span>
+                <span>#3, J Cross Rd, Tavarekere, Krishnappa Garden, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560029</span>
+              </li>
+              <li className="flex items-start gap-2 text-white/75 leading-relaxed">
+                <span className="shrink-0">📍</span>
+                <span>21/29, 2nd Main Road, near Ayyappa Temple, BTM Layout 1st Stage, Bangalore 560029</span>
               </li>
               <li className="flex items-start gap-2 text-ref-gold font-semibold">
                 <span className="shrink-0">🌏</span>
