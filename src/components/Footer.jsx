@@ -10,7 +10,7 @@ const Footer = () => {
                 <span className="text-ref-gold text-xl">☪</span>
               </div>
               <div>
-                <h3 className="font-serif-display text-xl font-black text-ref-gold leading-tight">Syed Maula</h3>
+                <h3 className="font-serif-display text-xl font-black text-ref-gold leading-tight">Syed Moula</h3>
                 <p className="text-ref-gold-soft text-xs">Aamil Kamil • Astrologer</p>
               </div>
             </div>
@@ -112,7 +112,7 @@ const Footer = () => {
       </div>
 
       <div className="bg-[#021400] py-3 pl-4 pr-24 sm:px-4 text-left sm:text-center text-xs text-white/50 border-t border-[#FFFFFF1C]">
-        © {new Date().getFullYear()} Syed Maula – Astrologer & Consultation Services. All Rights Reserved.
+        © {new Date().getFullYear()} Syed Moula – Astrologer & Consultation Services. All Rights Reserved.
       </div>
     </footer>
   )

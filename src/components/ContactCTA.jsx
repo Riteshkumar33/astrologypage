@@ -40,7 +40,7 @@ const ContactCTA = () => {
             </a>
           </div>
 
-          <p className="font-serif-display text-xl font-bold text-white">Syed Maula • Aamil Kamil</p>
+          <p className="font-serif-display text-xl font-bold text-white">Syed Moula • Aamil Kamil</p>
           <div className="text-ref-gold-soft text-sm mt-3 space-y-2 max-w-xl mx-auto">
             <p>
               📍 #3, J Cross Rd, Tavarekere, Krishnappa Garden, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560029

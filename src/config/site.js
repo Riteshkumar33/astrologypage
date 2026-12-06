@@ -1,20 +1,31 @@
 /** Central site config for SEO / AEO. Keep in sync with index.html + public SEO files. */
 export const SITE_URL = 'https://www.astrologersyedmola.com'
 
-export const SITE_NAME = 'Syed Maula – Aamil Kamil'
-export const SITE_TITLE = 'Best Muslim Astrologer in Bangalore | Syed Maula - Aamil Kamil'
+export const SITE_NAME = 'Syed Moula – Aamil Kamil'
+export const SITE_TITLE =
+  'Syed Moula Aamil Kamil | Best Astrologer Bangalore for Love Problems & Black Magic Removal'
 export const SITE_DESCRIPTION =
-  'Best Muslim Astrologer in Bangalore | Syed Maula - Aamil Kamil. Trusted consultation for love, marriage, career, family disputes, black magic removal & evil eye. Online & offline across Karnataka & India.'
+  'Syed Moula (Aamil Kamil / Amil Kamil) – trusted Muslim astrologer in Bangalore for love problems, black magic removal, marriage issues, vashikaran, evil eye (nazar) & career solutions. Online & offline consultation in BTM Layout, Karnataka & all over India.'
 
 export const SITE_KEYWORDS = [
+  'Syed Moula',
+  'Syed Moula Aamil Kamil',
+  'Aamil Kamil',
+  'Amil Kamil',
+  'Amil Kamil Bangalore',
+  'Aamil Kamil Bangalore',
   'Muslim Astrologer in Bangalore',
   'Best Astrologer Bangalore',
-  'Syed Maula',
-  'Aamil Kamil',
+  'Astrologer Bangalore',
+  'Astrologer near me Bangalore',
   'Love Problem Solution',
-  'Marriage Problem Solution',
+  'Love Problems Astrologer',
+  'Black Magic Removal',
   'Black Magic Removal Bangalore',
+  'Black Magic Specialist',
+  'Marriage Problem Solution',
   'Vashikaran Specialist',
+  'Evil Eye Removal',
   'Islamic Astrologer Karnataka',
   'BTM Layout Astrologer',
 ].join(', ')

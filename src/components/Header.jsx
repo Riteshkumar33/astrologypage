@@ -9,7 +9,7 @@ const Header = () => {
       <div className="bg-ref-dark border-b border-ref-gold/30 py-2">
         <div className="max-w-[1140px] mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-2 text-xs">
           <p className="text-ref-gold font-medium text-center md:text-left">
-            Are You Experiencing Difficulties In Your Life? Feel Free To Consult Muslim Astrologer Syed Maula
+            Love Problems? Black Magic? Feel Free To Consult Aamil Kamil Syed Moula – Astrologer in Bangalore
           </p>
           <div className="flex items-center gap-3 text-white/90">
             <span className="text-ref-gold font-semibold">📍 Karnataka & All Over India</span>
@@ -31,7 +31,7 @@ const Header = () => {
             </div>
             <div>
               <span className="font-serif-display text-2xl font-black text-ref-dark block leading-none">
-                Syed Maula
+                Syed Moula
               </span>
               <span className="text-xs font-semibold text-ref-olive tracking-wide">
                 Aamil Kamil • Astrologer & Consultation

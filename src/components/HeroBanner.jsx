@@ -3,15 +3,15 @@ import { useState, useEffect } from 'react'
 const slides = [
   {
     src: '/images/home/Gemini_Generated_Image_3qgggl3qgggl3qgg.png',
-    alt: 'Love Marriage & Relationship Solutions - Syed Maula',
+    alt: 'Love Marriage & Relationship Solutions - Syed Moula',
   },
   {
     src: '/images/home/Gemini_Generated_Image_dgkopxdgkopxdgko.png',
-    alt: 'Black Magic & Vashikaran Removal - Syed Maula',
+    alt: 'Black Magic & Vashikaran Removal - Syed Moula',
   },
   {
     src: '/images/home/Gemini_Generated_Image_skvnrdskvnrdskvn.png',
-    alt: 'Family, Health & Peace of Mind - Syed Maula',
+    alt: 'Family, Health & Peace of Mind - Syed Moula',
   },
 ]
 

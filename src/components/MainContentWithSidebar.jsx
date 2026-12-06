@@ -48,18 +48,19 @@ const MainContentWithSidebar = () => {
           {/* LEFT COLUMN (70%) */}
           <div className="w-full md:w-[70%] space-y-6">
             <h1 className="font-serif-display text-[28px] md:text-[35px] font-black text-ref-dark leading-tight">
-              Best Muslim Astrologer in Bangalore | Syed Maula – Aamil Kamil
+              Syed Moula Aamil Kamil | Best Astrologer in Bangalore for Love Problems & Black Magic Removal
             </h1>
 
             <p className="text-[16px] leading-[1.5em] text-ref-body">
-              Are you searching for a trusted and experienced Muslim Astrologer in Bangalore?{' '}
-              <strong>Syed Maula (Aamil Kamil)</strong> provides genuine spiritual guidance and effective life solutions
-              through the power of <strong>Dua, Ilm, and Amal</strong>. With years of experience, he helps individuals and
-              families overcome complex life challenges with complete confidentiality.
+              Searching for a trusted <strong>Aamil Kamil</strong> or <strong>Amil Kamil</strong> in Bangalore?{' '}
+              <strong>Syed Moula</strong> is a famous Muslim astrologer providing genuine spiritual guidance through{' '}
+              <strong>Dua, Ilm, and Amal</strong>. People across Karnataka and India consult him for{' '}
+              <strong>love problems</strong>, <strong>black magic removal</strong>, marriage issues, and life challenges —
+              with complete confidentiality.
             </p>
 
             <h2 className="font-serif-display text-[26px] md:text-[35px] font-black text-ref-dark leading-tight pt-2">
-              Famous & Trusted Astrologer for Love, Marriage & Career
+              Astrologer for Love Problems, Marriage & Career
             </h2>
 
             {/* Reference Highlight Callout Box (#FBC50B33 with border-left #FBC50B) */}
@@ -74,18 +75,29 @@ const MainContentWithSidebar = () => {
             </div>
 
             <p className="text-[16px] leading-[1.5em] text-ref-body">
-              Whether you are facing love & marriage obstacles, divorce and relationship issues, family disputes,
-              business or career setbacks, black magic effects, evil eye (Nazar), court & legal matters, or health and
-              mental stress, Syed Maula offers personalized spiritual remedies tailored to your situation.
+              If you are facing <strong>love problems</strong>, relationship conflicts, marriage delays, divorce stress,
+              family disputes, career setbacks, <strong>black magic</strong> effects, evil eye (Nazar), court cases, or
+              health and mental pressure, Syed Moula Aamil Kamil offers personalized spiritual remedies for your
+              situation.
             </p>
 
             <h2 className="font-serif-display text-[26px] md:text-[35px] font-black text-ref-dark leading-tight pt-2">
-              Contact a Trusted Muslim Astrologer Today
+              Black Magic Removal & Love Problem Solution Specialist
             </h2>
 
             <p className="text-[16px] leading-[1.5em] text-ref-body">
-              Consultations are available <strong>Online & Offline</strong> across Karnataka and all over India. Reach
-              out directly for personal consultation:
+              As a trusted <strong>Amil Kamil</strong> and astrologer in Bangalore (BTM Layout), Syed Moula helps with{' '}
+              <strong>black magic removal</strong>, vashikaran, nazar protection, and{' '}
+              <strong>love problem solutions</strong>. Guidance is available <strong>online and offline</strong> across
+              Karnataka and all over India.
+            </p>
+
+            <h2 className="font-serif-display text-[26px] md:text-[35px] font-black text-ref-dark leading-tight pt-2">
+              Contact Syed Moula – Aamil Kamil Today
+            </h2>
+
+            <p className="text-[16px] leading-[1.5em] text-ref-body">
+              Reach out directly for personal consultation with Bangalore’s trusted Aamil Kamil:
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
@@ -129,7 +141,7 @@ const MainContentWithSidebar = () => {
           {/* RIGHT COLUMN (30% Sidebar) */}
           <aside className="w-full md:w-[30%] space-y-5 md:sticky md:top-28">
             <h2 className="font-serif-display text-[24px] font-black text-ref-dark text-center">
-              Why Choose Syed Maula?
+              Why Choose Syed Moula Aamil Kamil?
             </h2>
 
             {/* 6 Feature Cards in 2-col grid matching post-776.css */}
@@ -153,11 +165,11 @@ const MainContentWithSidebar = () => {
             {/* Portrait Card matching reference border: 2px solid #FFBE00, border-radius: 8px */}
             <div className="bg-ref-dark border-2 border-ref-gold rounded-[8px] p-3 text-center">
               <h3 className="font-serif-display text-[22px] font-black text-white mb-2">
-                Syed Maula • Aamil Kamil
+                Syed Moula • Aamil Kamil
               </h3>
               <img
                 src="/images/2366bcba-be5f-4fa6-93de-3a5708573100.jpg"
-                alt="Syed Maula - Aamil-o-Kamil"
+                alt="Syed Moula Aamil Kamil Amil Kamil – Astrologer Bangalore love problems black magic removal"
                 className="w-full rounded-[6px] border border-ref-gold/50 object-cover mb-3"
               />
               <p className="urdu-text text-ref-gold text-sm font-bold text-center">
